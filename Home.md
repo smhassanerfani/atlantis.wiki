@@ -1,0 +1,3 @@
+## Welcome to the ATLANTIS wiki!
+
+More to come soon...
