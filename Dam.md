@@ -10,3 +10,6 @@ Dams have been viewed as one of the biggest engineering accomplishments. There a
 National Geographic Society.(2019, July 29).
 *Dams*.
 Retrieved (2021 July 17)
+from www.nationalgeographic.org/encyclopedia/dams/. 
+
+
