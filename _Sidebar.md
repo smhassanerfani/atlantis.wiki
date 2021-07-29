@@ -2,8 +2,12 @@
 
 * [Home](https://github.com/smhassanerfani/atlantis/wiki)
 
-**Natural Waterbodies**
+**Natural**
 
 * [Marsh](https://github.com/smhassanerfani/atlantis/wiki/Marsh)
+
+**Artificial**
+
 * [Spillway](https://github.com/smhassanerfani/atlantis/wiki/Swpillway)
 * [Lighthouse](https://github.com/smhassanerfani/atlantis/wiki/Lighthouse)
+* [Ship](https://github.com/smhassanerfani/atlantis/wiki/Ship)
