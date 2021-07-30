@@ -8,7 +8,7 @@
 
 **Artificial**
 
-* [Spillway](https://github.com/smhassanerfani/atlantis/wiki/Swpillway)
+* [Spillway](https://github.com/smhassanerfani/atlantis/wiki/Spillway)
 * [Lighthouse](https://github.com/smhassanerfani/atlantis/wiki/Lighthouse)
 * [Ship](https://github.com/smhassanerfani/atlantis/wiki/Ship)
 * [Dam](https://github.com/smhassanerfani/atlantis/wiki/Dam)
