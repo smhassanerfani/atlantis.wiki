@@ -5,7 +5,7 @@
 **Natural**
 
 * [Cliff](https://github.com/smhassanerfani/atlantis/wiki/Cliff)
-* [Cypress Tree](https://github.com/smhassanerfani/atlantis/wiki/Cypress Tree)
+* [Cypress Tree](https://github.com/smhassanerfani/atlantis/wiki/CypressTree)
 * [Delta](https://github.com/smhassanerfani/atlantis/wiki/Delta)
 * [Estuary](https://github.com/smhassanerfani/atlantis/wiki/Estuary)
 * [Flood](https://github.com/smhassanerfani/atlantis/wiki/Flood)
