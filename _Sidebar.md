@@ -23,6 +23,9 @@
 
 **Artificial**
 
+* [Breakwater](https://github.com/smhassanerfani/atlantis/wiki/Breakwater)
+* [Bridge](https://github.com/smhassanerfani/atlantis/wiki/Bridge)
+* [Canal](https://github.com/smhassanerfani/atlantis/wiki/Canal)
 * [Culvert](https://github.com/smhassanerfani/atlantis/wiki/Culvert)
 * [Dam](https://github.com/smhassanerfani/atlantis/wiki/Dam)
 * [Ditch](https://github.com/smhassanerfani/atlantis/wiki/Ditch)
