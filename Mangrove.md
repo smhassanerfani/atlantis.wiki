@@ -26,7 +26,7 @@ National Oceanic and Atmospheric Administration (NOAA), U.S. Department of Comme
 Retrieved (2021, July 14), 
 from https://oceanservice.noaa.gov/facts/mangroves.html
 
-<a id="4">[4]</a>  
+<a id="4">[4]</a> 
 The Ocean Portal Team & Feller, C. (2018, April). 
 *MANGROVES*. 
 Smithsonian Ocean Portal: Find Your Blue. 
