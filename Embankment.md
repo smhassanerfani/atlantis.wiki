@@ -27,7 +27,7 @@ from https://www.fhwa.dot.gov/publications/research/infrastructure/structures/97
 
 <a id="4">[4]</a>
 Government of India Central Water Commission Central Dam Safety Organization. (2017, June).
-*Guidelines for Safety Inspections of Dams*
+*Guidelines for Safety Inspections of Dams*.
 Retrieved (2021, August 2),
 from https://www.researchgate.net/publication/321288327_Guidelines_for_Safety_Inspection_of_Dams
 
