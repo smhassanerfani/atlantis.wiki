@@ -22,6 +22,7 @@
 * [Shoreline](https://github.com/smhassanerfani/atlantis/wiki/Shoreline)
 * [Snow](https://github.com/smhassanerfani/atlantis/wiki/Snow)
 * [Waterfall](https://github.com/smhassanerfani/atlantis/wiki/Waterfall)
+* [Wetland](https://github.com/smhassanerfani/atlantis/wiki/Wetland)
 
 **Artificial**
 
