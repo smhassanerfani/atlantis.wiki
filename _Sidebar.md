@@ -33,7 +33,7 @@
 * [Dam](https://github.com/smhassanerfani/atlantis/wiki/Dam)
 * [Ditch](https://github.com/smhassanerfani/atlantis/wiki/Ditch)
 * [Embankment](https://github.com/smhassanerfani/atlantis/wiki/Embankment)
-* [Floodbank & Levee](https://github.com/smhassanerfani/atlantis/wiki/Floodbank-&-Levee)
+* [Levee](https://github.com/smhassanerfani/atlantis/wiki/Levee)
 * [Lighthouse](https://github.com/smhassanerfani/atlantis/wiki/Lighthouse)
 * [Offshore Platform](https://github.com/smhassanerfani/atlantis/wiki/Offshore-Platform)
 * [Pier](https://github.com/smhassanerfani/atlantis/wiki/Pier)
