@@ -17,4 +17,4 @@ from www.nationalgeographic.org/encyclopedia/coast/
 U.S. Climate Resilience Toolkit. (2021, April 1). 
 *Coastal Erosion*. 
 Retrieved (2021, July 20), 
-from toolkit.climate.gov/topics/coastal-flood-risk/coastal-erosion
+from toolkit.climate.gov/topics/coastal-flood-risk/coastal-erosion 
