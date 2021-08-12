@@ -19,6 +19,7 @@
 * [Rapids](https://github.com/smhassanerfani/atlantis/wiki/Rapids)
 * [River](https://github.com/smhassanerfani/atlantis/wiki/River)
 * [Sea](https://github.com/smhassanerfani/atlantis/wiki/Sea)
+* [Shoreline](https://github.com/smhassanerfani/atlantis/wiki/Shoreline)
 * [Snow](https://github.com/smhassanerfani/atlantis/wiki/Snow)
 * [Waterfall](https://github.com/smhassanerfani/atlantis/wiki/Waterfall)
 
