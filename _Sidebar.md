@@ -7,7 +7,6 @@
 * [Cliff](https://github.com/smhassanerfani/atlantis/wiki/Cliff)
 * [Cypress Tree](https://github.com/smhassanerfani/atlantis/wiki/Cypress-Tree)
 * [Delta](https://github.com/smhassanerfani/atlantis/wiki/Delta)
-* [Estuary](https://github.com/smhassanerfani/atlantis/wiki/Estuary)
 * [Fjord](https://github.com/smhassanerfani/atlantis/wiki/Fjord)
 * [Flood](https://github.com/smhassanerfani/atlantis/wiki/Flood)
 * [Glacier](https://github.com/smhassanerfani/atlantis/wiki/Glacier)
