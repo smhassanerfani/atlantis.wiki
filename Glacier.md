@@ -6,7 +6,7 @@ A formation of snow officially becomes a glacier “when the weight of the ice a
 
 For this glacial formation, temperatures are expected to be “at or close to 0°C [32°F] for temperate glaciers, while the upper part of the ice sheet may be as cold as -40 to -60°C[-40 to -76°F]” [[4]](#4). 
 
-A physical feature that stands out about glaciers are crevasses that may be seen along the surface. These are caused by tension “building within the brittle, upper part of the ice,” leading to “the top of the glacier fracturing,” which develops from “the different speeds at which the glacier moves” [[2]](#2). A similar feature are moulins, which “are deep, nearly-vertical pipeline in the glacier formed by meltwater on top of the glacier falling through a crack in the ice, and are often much deeper than crevasses” [[2]](#2). 
+A physical feature that stands out about glaciers are crevasses that may be seen along the surface. These are caused by tension “building within the brittle, upper part of the ice,” leading to “the top of the glacier fracturing,” which develops from “the different speeds at which the glacier moves." A similar feature are moulins, which “are deep, nearly-vertical pipeline in the glacier formed by meltwater on top of the glacier falling through a crack in the ice, and are often much deeper than crevasses” [[2]](#2). 
 
 Lastly, in the case of “where a glacier meets the coast, it becomes a tidewater glacier” with “its leading edge floating in the water, forming cliffs of ice,” with “chunks of ice at the edge of the tidewater glacier breaking away into the water—a process called calving,” which produces icebergs [[2]](#2).
 
