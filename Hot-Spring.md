@@ -2,7 +2,7 @@ Defined as “forming when water deep below the Earth’s surface is heated by r
 
 Hot springs differ from many other waterbodies with their extreme water temperatures. The National Park Services (NPS) says that hot spring water temperature averages at “143 degrees Fahrenheit,” with “the temperature of earth’s crust increasing with depth, average—3 to 5 degrees F for every 300 feet down” [[2]](#2). However, a more general definition of a hot springs’ temperature has been said to be anything over 98 degrees Fahrenheit [[3]](#3). 
 
-Hot springs also set themselves apart from other waterbodies with their vibrant colors. This color is caused by a “living species called thermophiles. Thermophiles are microorganisms that live in extremely high temperatures, and it is estimated that trillions of thermophiles are grouped together and create the color seen in hot springs” [[2]](#2). The differences in color, or “color boundaries” within hot springs are due to “specific temperature limits for thermophiles to live in” [[2]](#2).
+Hot springs also set themselves apart from other waterbodies with their vibrant colors. This color is caused by a “living species called thermophiles. Thermophiles are microorganisms that live in extremely high temperatures, and it is estimated that trillions of thermophiles are grouped together and create the color seen in hot springs." The differences in color, or “color boundaries” within hot springs are due to “specific temperature limits for thermophiles to live in” [[2]](#2).
 
 ## References
 <a id="1">[1]</a> 
