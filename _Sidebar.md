@@ -31,7 +31,6 @@
 * [Culvert](https://github.com/smhassanerfani/atlantis/wiki/Culvert)
 * [Dam](https://github.com/smhassanerfani/atlantis/wiki/Dam)
 * [Ditch](https://github.com/smhassanerfani/atlantis/wiki/Ditch)
-* [Embankment](https://github.com/smhassanerfani/atlantis/wiki/Embankment)
 * [Levee](https://github.com/smhassanerfani/atlantis/wiki/Levee)
 * [Lighthouse](https://github.com/smhassanerfani/atlantis/wiki/Lighthouse)
 * [Offshore Platform](https://github.com/smhassanerfani/atlantis/wiki/Offshore-Platform)
