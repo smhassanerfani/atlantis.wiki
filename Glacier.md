@@ -4,7 +4,7 @@ Of the two major glaciers, alpine glaciers are those that are “pulled by gravi
 
 A formation of snow officially becomes a glacier “when the weight of the ice and snow (thickening snowfield) becomes great enough, and the formation begins to move (flow down-slope),” and the appearance of “signs of flow in a perennial snow patch” will occur [[3]](#3). The immense glacial weight leads to “so much pressure that the firn and snow melt without any increase in temperature. The meltwater makes the bottom of the heavy glacier slicker and more able to spread across the landscape” [[2]](#2).
 
-For this glacial formation, temperatures are expected to be “at or close to 0°C [32°F] for temperate glaciers, while the upper part of the ice sheet may be as cold as -40 to -60°C[-40 to -76°F]” [[4]](#4). 
+For this glacial formation, temperatures are expected to be “at or close to 0°C [32°F] for temperate glaciers, while the upper part of the ice sheet may be as cold as -40 to -60°C [-40 to -76°F]” [[4]](#4). 
 
 A physical feature that stands out about glaciers are crevasses that may be seen along the surface. These are caused by tension “building within the brittle, upper part of the ice,” leading to “the top of the glacier fracturing,” which develops from “the different speeds at which the glacier moves." A similar feature are moulins, which “are deep, nearly-vertical pipeline in the glacier formed by meltwater on top of the glacier falling through a crack in the ice, and are often much deeper than crevasses” [[2]](#2). 
 
